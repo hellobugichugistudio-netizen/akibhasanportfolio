@@ -37,7 +37,7 @@
     </a>
     <button class="menu" type="button" aria-label="Open navigation" aria-controls="nav" aria-expanded="false">☰</button>
     <nav class="navlinks" id="nav">
-      <a href="#about">About</a><a href="#studio">The Studio</a><a href="#work">Selected Work</a><a href="#experience">Experience</a><a href="#contact" class="nav-cta">Let’s connect ↗</a>
+      <a href="#about">About</a><a href="#studio">The Studio</a><a href="#work">Selected Work</a><a href="#experience">Experience</a><a href="#insights">Insights</a><a href="#contact" class="nav-cta">Let’s connect ↗</a><button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch theme"><span aria-hidden="true">◐</span></button>
     </nav>
   </div>
 </header>
@@ -112,14 +112,35 @@
 <section class="section work" id="work">
   <div class="container">
     <div class="work-heading reveal"><div><div class="eyebrow"><i></i> 03 / SELECTED FIELDWORK</div><h2>Where brands<br><em>meet people.</em></h2></div><p>Selected moments from retail execution, FMCG campaigns, event support and in-store visibility. A glimpse of the work behind the learning.</p></div>
-    <div class="work-grid">
-      <a class="work-card work-large reveal" href="assets/experience/7up-street-food-activation.jpg" target="_blank" rel="noopener"><div class="work-image"><img src="assets/experience/7up-street-food-activation.jpg" alt="Street Food Bole 7UP university activation" loading="lazy"></div><div class="work-meta"><span>CAMPAIGN · CONSUMER ENGAGEMENT</span><b>01 ↗</b></div><h3>Street Food Bole 7UP</h3><p>University activation and student engagement.</p></a>
-      <a class="work-card reveal" href="assets/experience/retail-cooler-check.jpg" target="_blank" rel="noopener"><div class="work-image"><img src="assets/experience/retail-cooler-check.jpg" alt="Retail cooler and product visibility check" loading="lazy"></div><div class="work-meta"><span>MODERN TRADE · RETAIL</span><b>02 ↗</b></div><h3>Retail visibility</h3><p>Cooler checks, shelf presence and availability.</p></a>
-      <a class="work-card reveal" href="assets/experience/7up-refreshment-zone.jpg" target="_blank" rel="noopener"><div class="work-image"><img src="assets/experience/7up-refreshment-zone.jpg" alt="7UP refreshment zone activation setup" loading="lazy"></div><div class="work-meta"><span>EVENT · BRAND EXPERIENCE</span><b>03 ↗</b></div><h3>7UP Refreshment Zone</h3><p>Bringing a brand into a live event environment.</p></a>
-      <a class="work-card reveal" href="assets/experience/pepsi-go-pack-posm.jpg" target="_blank" rel="noopener"><div class="work-image"><img src="assets/experience/pepsi-go-pack-posm.jpg" alt="Pepsi Go Pack retail promotional material" loading="lazy"></div><div class="work-meta"><span>IN-STORE · POSM</span><b>04 ↗</b></div><h3>In-store execution</h3><p>Retail promotional material and point-of-sale visibility.</p></a>
-      <a class="work-card reveal" href="assets/experience/wellspring-product-range.jpg" target="_blank" rel="noopener"><div class="work-image"><img src="assets/experience/wellspring-product-range.jpg" alt="Wellspring product range" loading="lazy"></div><div class="work-meta"><span>MODERN TRADE · PRODUCT</span><b>05 ↗</b></div><h3>Product range observation</h3><p>Understanding product assortment and retail context.</p></a>
+    <div class="work-filters" role="group" aria-label="Filter selected work">
+      <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">All work</button>
+      <button class="filter-button" type="button" data-filter="campaign" aria-pressed="false">Campaigns</button>
+      <button class="filter-button" type="button" data-filter="retail" aria-pressed="false">Retail & trade</button>
+      <button class="filter-button" type="button" data-filter="event" aria-pressed="false">Events</button>
+      <button class="filter-button" type="button" data-filter="posm" aria-pressed="false">In-store</button>
     </div>
-    <p class="work-note">Selected photographs are presented as experience documentation; they do not imply sole ownership of the campaigns or brands shown.</p>
+    <div class="work-grid">
+      <a class="work-card work-large reveal" data-category="campaign event" href="assets/experience/7up-street-food-activation.jpg" target="_blank" rel="noopener"><div class="work-image"><img src="assets/experience/7up-street-food-activation.jpg" alt="Street Food Bole 7UP university activation" loading="lazy"></div><div class="work-meta"><span>CAMPAIGN · CONSUMER ENGAGEMENT</span><b>01 ↗</b></div><h3>Street Food Bole 7UP</h3><p>University activation and student engagement.</p></a>
+      <a class="work-card reveal" data-category="retail" href="assets/experience/retail-cooler-check.jpg" target="_blank" rel="noopener"><div class="work-image"><img src="assets/experience/retail-cooler-check.jpg" alt="Retail cooler and product visibility check" loading="lazy"></div><div class="work-meta"><span>MODERN TRADE · RETAIL</span><b>02 ↗</b></div><h3>Retail visibility</h3><p>Cooler checks, shelf presence and availability.</p></a>
+      <a class="work-card reveal" data-category="event campaign" href="assets/experience/7up-refreshment-zone.jpg" target="_blank" rel="noopener"><div class="work-image"><img src="assets/experience/7up-refreshment-zone.jpg" alt="7UP refreshment zone activation setup" loading="lazy"></div><div class="work-meta"><span>EVENT · BRAND EXPERIENCE</span><b>03 ↗</b></div><h3>7UP Refreshment Zone</h3><p>Bringing a brand into a live event environment.</p></a>
+      <a class="work-card reveal" data-category="posm retail" href="assets/experience/pepsi-go-pack-posm.jpg" target="_blank" rel="noopener"><div class="work-image"><img src="assets/experience/pepsi-go-pack-posm.jpg" alt="Pepsi Go Pack retail promotional material" loading="lazy"></div><div class="work-meta"><span>IN-STORE · POSM</span><b>04 ↗</b></div><h3>In-store execution</h3><p>Retail promotional material and point-of-sale visibility.</p></a>
+      <a class="work-card reveal" data-category="retail" href="assets/experience/wellspring-product-range.jpg" target="_blank" rel="noopener"><div class="work-image"><img src="assets/experience/wellspring-product-range.jpg" alt="Wellspring product range" loading="lazy"></div><div class="work-meta"><span>MODERN TRADE · PRODUCT</span><b>05 ↗</b></div><h3>Product range observation</h3><p>Understanding product assortment and retail context.</p></a>
+    </div>
+    <div class="case-study-heading"><span>BEYOND THE PHOTOGRAPH</span><p>Context, contribution and what each experience taught me.</p></div>
+    <div class="case-study-grid">
+      <details class="case-study reveal">
+        <summary><span class="case-number">01 / CAMPAIGN</span><strong>Street Food Bole 7UP</strong><span class="case-open">＋</span></summary>
+        <div class="case-body"><p class="case-lead">A university-facing FMCG activation built around student engagement and a street-food theme.</p><dl><div><dt>Context</dt><dd>Trade marketing internship and a live university activation environment.</dd></div><div><dt>My contribution</dt><dd>Supported field execution, activation activities and consumer engagement as part of the campaign team.</dd></div><div><dt>Perspective</dt><dd>Brand experiences become more memorable when the idea connects naturally with the audience and the environment.</dd></div></dl><span class="case-disclaimer">Experience documentation. Not a claim of sole campaign ownership.</span></div>
+      </details>
+      <details class="case-study reveal">
+        <summary><span class="case-number">02 / MODERN TRADE</span><strong>Retail visibility & execution</strong><span class="case-open">＋</span></summary>
+        <div class="case-body"><p class="case-lead">A market-facing view of the details that shape product presence at retail.</p><dl><div><dt>Context</dt><dd>FMCG and modern trade fieldwork across retail environments.</dd></div><div><dt>My contribution</dt><dd>Outlet follow-up, product availability observation, cooler and shelf visibility checks, and retail execution support.</dd></div><div><dt>Perspective</dt><dd>Brand strategy has to survive contact with the shelf: availability, visibility and consistent execution matter.</dd></div></dl><span class="case-disclaimer">Illustrative professional experience; no confidential company data or performance claims.</span></div>
+      </details>
+      <details class="case-study reveal">
+        <summary><span class="case-number">03 / PRODUCT BUILDING</span><strong>Bugichugi POS</strong><span class="case-open">＋</span></summary>
+        <div class="case-body"><p class="case-lead">A founder-led SaaS initiative focused on helping businesses manage day-to-day operations.</p><dl><div><dt>Product focus</dt><dd>Offline-first billing, sales tracking, inventory, reporting and cloud synchronisation.</dd></div><div><dt>My role</dt><dd>Founder-led product direction, business positioning and venture development under Bugichugi Studio.</dd></div><div><dt>Product status</dt><dd>Live SaaS product, with the restaurant POS experience available and further business categories planned.</dd></div></dl><a class="case-link" href="https://bugichugi-pos.vercel.app/" target="_blank" rel="noopener">Explore Bugichugi POS ↗</a></div>
+      </details>
+    </div>\n    <p class="work-note">Selected photographs are presented as experience documentation; they do not imply sole ownership of the campaigns or brands shown.</p>
   </div>
 </section>
 <section class="section experience" id="experience">
@@ -144,9 +165,19 @@
     </div>
   </div>
 </section>
-<section class="section credentials">
+<section class="section insights" id="insights">
+  <div class="container">
+    <div class="insights-heading reveal"><div><div class="eyebrow"><i></i> 06 / NOTES FROM THE FIELD</div><h2>Ideas shaped<br><em>by experience.</em></h2></div><p>Short perspectives on brand building, market understanding and creating useful businesses.</p></div>
+    <div class="insight-grid">
+      <article class="insight-card reveal"><span>FIELD NOTE 01 · FMCG & RETAIL</span><h3>The shelf is where brand promises meet reality.</h3><p>Strong communication can create interest, but the retail experience still has to deliver. Availability, visibility and execution are practical parts of how a brand is experienced.</p></article>
+      <article class="insight-card reveal"><span>FIELD NOTE 02 · CREATOR ECONOMY</span><h3>Creators need positioning, not only posting schedules.</h3><p>A clear point of view, audience relevance and a professional collaboration offer help turn content creation into a more understandable partnership for brands.</p></article>
+      <article class="insight-card reveal"><span>FIELD NOTE 03 · ENTREPRENEURSHIP</span><h3>Build around a real business problem.</h3><p>When developing a product, I start with the everyday workflow: what slows a business down, what must keep working, and what information helps people make better decisions.</p></article>
+    </div>
+    <div class="founder-note reveal"><span> A NOTE FROM THE FOUNDER </span><p>“I believe creativity becomes more valuable when it is connected to context, clear thinking and consistent execution. That is the perspective I bring to every brand, project and product I help build.”</p><b>Md. Akib Hasan</b></div>
+  </div>
+</section>\n<section class="section credentials">
   <div class="container credentials-grid">
-    <div class="reveal"><div class="eyebrow"><i></i> 06 / EDUCATION & CONTINUOUS LEARNING</div><h2>Always learning.<br><em>Always building.</em></h2><p>Formal study, professional curiosity and learning through practical work.</p></div>
+    <div class="reveal"><div class="eyebrow"><i></i> 07 / EDUCATION & CONTINUOUS LEARNING</div><h2>Always learning.<br><em>Always building.</em></h2><p>Formal study, professional curiosity and learning through practical work.</p></div>
     <div class="credential-list reveal">
       <div><b>Bachelor of Business Administration — Marketing</b><span>Independent University, Bangladesh · 2026</span></div>
       <div><b>Google Digital Marketing</b><span>Certification</span></div>
@@ -159,11 +190,24 @@
 </section>
 <section class="contact" id="contact">
   <div class="container contact-inner">
-    <div class="eyebrow"><i></i> 07 / START A CONVERSATION</div>
+    <div class="eyebrow"><i></i> 08 / START A CONVERSATION</div>
     <h2>Have a good idea?<br><em>Let’s build on it.</em></h2>
     <p>For brand projects, creative collaborations, business opportunities or professional conversations — reach out.</p>
     <div class="contact-actions"><a class="button light" href="mailto:hello.bugichugistudio@gmail.com">Email me <span>↗</span></a><a class="button contact-outline" href="https://www.linkedin.com/in/md-akib-hasan-/" target="_blank" rel="noopener">Connect on LinkedIn <span>↗</span></a></div>
-    <div class="contact-social"><a href="https://www.linkedin.com/in/md-akib-hasan-/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://www.instagram.com/bugichugi_studio" target="_blank" rel="noopener">Instagram ↗</a><a href="https://bugichugistudio.com/" target="_blank" rel="noopener">Bugichugi Studio ↗</a><a href="https://github.com/hellobugichugistudio-netizen/akibhasanportfolio" target="_blank" rel="noopener">GitHub ↗</a></div>
+    <form class="contact-form" name="portfolio-inquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html">
+      <input type="hidden" name="form-name" value="portfolio-inquiry">
+      <p class="form-honeypot"><label>Leave this field empty <input name="bot-field"></label></p>
+      <div class="form-grid">
+        <label>Your name<input type="text" name="name" autocomplete="name" placeholder="Name" required></label>
+        <label>Email address<input type="email" name="email" autocomplete="email" placeholder="you@example.com" required></label>
+        <label class="form-wide">What would you like to discuss?
+          <select name="inquiry" required><option value="" selected disabled>Select an inquiry type</option><option>Brand or marketing project</option><option>Business partnership</option><option>Career opportunity</option><option>Speaking or collaboration</option><option>Something else</option></select>
+        </label>
+        <label class="form-wide">A little about your idea<textarea name="message" rows="4" placeholder="Share a few details..." required></textarea></label>
+      </div>
+      <button class="button light form-submit" type="submit">Send inquiry <span>↗</span></button>
+      <p class="form-note">Your message will be sent through the website’s contact form. You can also email directly at hello.bugichugistudio@gmail.com.</p>
+    </form>\n    <div class="contact-social"><a href="https://www.linkedin.com/in/md-akib-hasan-/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://www.instagram.com/bugichugi_studio" target="_blank" rel="noopener">Instagram ↗</a><a href="https://bugichugistudio.com/" target="_blank" rel="noopener">Bugichugi Studio ↗</a><a href="https://github.com/hellobugichugistudio-netizen/akibhasanportfolio" target="_blank" rel="noopener">GitHub ↗</a></div>
   </div>
 </section>
 </main>
