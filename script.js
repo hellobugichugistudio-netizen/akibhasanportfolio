@@ -4,7 +4,44 @@
   const nav = document.getElementById('nav');
   const progress = document.querySelector('.reading-progress span');
   const year = document.getElementById('year');
+  const themeToggle = document.querySelector('.theme-toggle');
+  const filterButtons = [...document.querySelectorAll('.filter-button')];
+  const workCards = [...document.querySelectorAll('.work-card[data-category]')];
   year.textContent = new Date().getFullYear();
+
+  // Theme preference: persist when browser storage is available.
+  const savedTheme = (() => { try { return localStorage.getItem('akib-portfolio-theme'); } catch (_) { return null; } })();
+  const systemDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+  const applyTheme = (theme) => {
+    document.documentElement.dataset.theme = theme;
+    if (themeToggle) {
+      themeToggle.setAttribute('aria-label', theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
+      themeToggle.setAttribute('aria-pressed', String(theme === 'dark'));
+      themeToggle.title = theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode';
+    }
+  };
+  applyTheme(savedTheme === 'dark' || savedTheme === 'light' ? savedTheme : (systemDark ? 'dark' : 'light'));
+  themeToggle?.addEventListener('click', () => {
+    const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+    applyTheme(next);
+    try { localStorage.setItem('akib-portfolio-theme', next); } catch (_) {}
+  });
+
+  // Filter the selected-work gallery without removing its content from the page.
+  filterButtons.forEach((button) => {
+    button.addEventListener('click', () => {
+      const filter = button.dataset.filter;
+      filterButtons.forEach((item) => {
+        const active = item === button;
+        item.classList.toggle('active', active);
+        item.setAttribute('aria-pressed', String(active));
+      });
+      workCards.forEach((card) => {
+        const categories = (card.dataset.category || '').split(/\\s+/);
+        card.hidden = filter !== 'all' && !categories.includes(filter);
+      });
+    });
+  });
 
   const setMenu = (open) => {
     nav.classList.toggle('open', open);
