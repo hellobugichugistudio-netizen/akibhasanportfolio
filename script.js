@@ -37,7 +37,7 @@
         item.setAttribute('aria-pressed', String(active));
       });
       workCards.forEach((card) => {
-        const categories = (card.dataset.category || '').split(/\\s+/);
+        const categories = (card.dataset.category || '').split(/\s+/);
         card.hidden = filter !== 'all' && !categories.includes(filter);
       });
     });
